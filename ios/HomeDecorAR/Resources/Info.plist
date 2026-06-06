@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key>
+    <string>HomeDecorAR</string>
+    <key>NSCameraUsageDescription</key>
+    <string>HomeDecorAR uses the camera to overlay 3D furniture and decor on your real room.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>HomeDecorAR uses the microphone so you can describe decor by voice.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>HomeDecorAR converts your voice description into a search prompt.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>HomeDecorAR can save snapshots of decorated rooms to your photos.</string>
+    <key>UIRequiredDeviceCapabilities</key>
+    <array>
+        <string>arm64</string>
+        <string>arkit</string>
+    </array>
+    <key>UIApplicationSceneManifest</key>
+    <dict>
+        <key>UIApplicationSupportsMultipleScenes</key>
+        <false/>
+    </dict>
+    <key>BackendBaseURL</key>
+    <string>http://10.0.0.15:8787</string>
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsLocalNetworking</key>
+        <true/>
+    </dict>
+    <key>UILaunchScreen</key>
+    <dict>
+        <key>UIColorName</key>
+        <string>AccentColor</string>
+    </dict>
+    <key>UIStatusBarStyle</key>
+    <string>UIStatusBarStyleLightContent</string>
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <false/>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+</dict>
+</plist>

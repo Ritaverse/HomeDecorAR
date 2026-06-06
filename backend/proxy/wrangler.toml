@@ -1,0 +1,11 @@
+name = "homedecor-proxy"
+main = "src/index.ts"
+compatibility_date = "2026-04-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+CLAUDE_MODEL = "claude-opus-4-7"
+
+# Set with: wrangler secret put CLAUDE_API_KEY
+# Set with: wrangler secret put SKETCHFAB_TOKEN
+# Set with: wrangler secret put MESHY_API_KEY

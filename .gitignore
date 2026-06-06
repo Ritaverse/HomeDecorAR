@@ -1,0 +1,20 @@
+# Xcode
+**/xcuserdata/
+**/*.xcworkspace/xcuserdata/
+**/DerivedData/
+build/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Package.resolved
+
+# Node / Wrangler
+node_modules/
+.wrangler/
+.dev.vars
+.env
+.env.local
+
+# macOS
+.DS_Store
